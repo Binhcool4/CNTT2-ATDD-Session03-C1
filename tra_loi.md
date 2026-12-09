@@ -1,0 +1,1 @@
+Nếu Nam giao luôn mà không hỏi, agent sẽ phải đoán những dòng bảng tính cần đọc, vị trí của phần mới, cách xử lý việc đã xong chưa có người và mục đích chị Linh cần phần này. Các sai sót về yêu cầu này thuộc nguồn "không biết" vì chỉ nằm trong ý định hoặc lời yêu cầu của chị Linh, không có trong code, test hay dữ liệu.
